@@ -93,4 +93,4 @@ AI was used to clean up this file.
 **Summary:** I ran 5 test cases. 3 passed and 2 failed. Both failures come from one bug (DEF-001): the Decrement button adds 1 instead of subtracting 1.
 
 ## AI Transparency
-AI (Kiro) helped me write these documents and run the tests.
+AI was used to reformat the information in this file
